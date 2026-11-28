@@ -260,8 +260,8 @@ As telas de menu e cadastro compartilham uma `BindingList<Cadastro>`. Após a gr
 ### 1. Obter o projeto
 
 ```bash
-git clone https://github.com/kauanfernandes05/CursoWindowsForms.git
-cd CursoWindowsForms
+git clone https://github.com/kauanfernandes05/ProjetoForm.git
+cd ProjetoForm
 ```
 
 Também é possível usar **Code → Download ZIP** no GitHub e extrair o conteúdo.
