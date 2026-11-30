@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📝 Sistema de Cadastros e Relatórios
+# 📝 Gerenciamento de cadastros
 
 **Uma aplicação desktop em C# para gerenciar cadastros, pesquisar informações e gerar relatórios para impressão.**
 
