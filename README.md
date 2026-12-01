@@ -518,8 +518,15 @@ Abra `ConexaoBanco.cs` e ajuste a string para a sua instância.
 
 ```csharp
 private static readonly string stringConexao =
-    @"Server=SEU_SERVIDOR;Database=CadastroDB;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;";
+    @"Server=SEU_SERVIDOR;Database=SEU-BANCO;Integrated Security=True;Encrypt=True;TrustServerCertificate=True;";
 ```
+Na string de conexão, substitua:
+
+- `SEU-SERVIDOR`: pelo nome da sua instância SQL Server.
+- `SEU-BANCO`: pelo nome do banco criado.
+
+Se executou o script deste README sem modificações, use
+`CadastroDB` no lugar de `SEU-BANCO`.
 
 Exemplos de valor para `Server`:
 
